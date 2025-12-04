@@ -1,0 +1,56 @@
+body {
+	
+	font-family:arial;
+    background-color:mediumseagreen;
+color:brown;}
+
+ul {background-color:brown;
+border: solid 5px;
+border-color:green;
+border-top-style;dotted;
+border-bottom-style:dashed;
+padding-top:5px;
+}
+
+
+
+nav ul {
+	   background-color:beige;
+	   border: solid 1px black;
+	   list-style-type:none;
+	   padding:0px;
+	   margin: 0px;
+	   overflow:hidden;
+}
+
+nav a{
+	text-decoration:none;
+	color:blue;
+	padding:10px;
+	display: block;
+	text-align:center;
+}
+
+nav a:hover{
+	background-color:chocolate;
+}
+
+nav li{
+float: left}
+
+.bawah ul {
+background-color:lightblue;
+}
+
+.bawah li {
+float:right;}
+
+.bawah a:hover{
+background-color:black;}
+
+	
+	
+
+   
+
+	
